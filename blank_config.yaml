@@ -137,11 +137,11 @@ rules:
   - RULE-SET,lancidr,DIRECT
   - RULE-SET,cncidr,DIRECT
   - RULE-SET,special,DIRECT
-  - RULE-SET,proxy,PROXY
+  - RULE-SET,proxy,Proxy
   
   - RULE-SET,custom-direct,DIRECT
   - GEOIP,LAN,DIRECT,no-resolve
   - GEOIP,CN,DIRECT,no-resolve
   - GEOIP,LAN,DIRECT
   - GEOIP,CN,DIRECT
-  - MATCH,PROXY
+  - MATCH,Proxy
