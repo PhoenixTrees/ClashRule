@@ -13,7 +13,7 @@ proxies:
     type: direct
     udp: true
 proxy-groups: 
-  - name: 空白配置
+  - name: Proxy
     type: "select"
     proxies:
       - DIRECT
