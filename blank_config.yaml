@@ -13,7 +13,7 @@ proxies:
     type: direct
     udp: true
 proxy-groups: 
-  - name: Proxy
+  - name: Default Proxy
     type: "select"
     proxies:
       - DIRECT
@@ -137,11 +137,11 @@ rules:
   - RULE-SET,lancidr,DIRECT
   - RULE-SET,cncidr,DIRECT
   - RULE-SET,special,DIRECT
-  - RULE-SET,proxy,Proxy
+  - RULE-SET,proxy,Default Proxy
   
   - RULE-SET,custom-direct,DIRECT
   - GEOIP,LAN,DIRECT,no-resolve
   - GEOIP,CN,DIRECT,no-resolve
   - GEOIP,LAN,DIRECT
   - GEOIP,CN,DIRECT
-  - MATCH,Proxy
+  - MATCH,Default Proxy
