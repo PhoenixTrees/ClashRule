@@ -1,0 +1,23 @@
+# 自定义国内域名补充名单 —— 弥补 geosite:private,cn 的 DNS 解析漏网
+#
+# 挂载方式（192.168.31.1 OpenClash）:
+#   rule-provider 名: custom-domestic（定义在 /etc/openclash/config/自用.yaml）
+#   DNS 策略: "rule-set:custom-domestic" -> 127.0.0.1:5533（SmartDNS）
+#   策略源文件: /etc/openclash/custom/openclash_custom_domain_dns_policy.list
+#
+# 维护说明:
+#   - geosite:cn 已覆盖全部 .cn TLD 与主流国内站点（2026-12-10 黑洞法实测:
+#     baidu/gitee/b3log/sspai/wiz 等均命中），本名单聚焦 geosite 漏网的
+#     非 .cn TLD 个人站点、新服务、国内长尾域名
+#   - DOMAIN-SUFFIX 后缀匹配，自动覆盖所有子域名；DOMAIN-KEYWORD 按关键字匹配
+#   - 修改后路由器按 interval=86400s 自动同步；立即生效可在路由器执行:
+#     curl -sL https://raw.githubusercontent.com/PhoenixTrees/ClashRule/refs/heads/main/custom_domestic.yaml \
+#       -o /etc/openclash/rule_provider/custom-domestic.yaml
+#     然后热重载: curl -X PUT "http://127.0.0.1:9090/configs?force=true" ...
+#
+# 实测记录（2026-12-10，黑洞法）: tong.ink 未命中 geosite:cn，
+#   此前 DNS 走海外 DoH；加入本名单后改走 SmartDNS
+
+payload:
+  # 自有域名
+  - DOMAIN-SUFFIX,tong.ink
