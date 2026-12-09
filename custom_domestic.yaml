@@ -1,26 +1,2 @@
-# ============================================================
-# custom_domestic.yaml — 自定义国内域名 DNS 补充名单
-# ============================================================
-# 用途：补充 geosite:private,cn —— 把「走国内直连、但没被 geosite
-#       收录的漏网国内域名」交给 smartdns 解析。
-#
-# 挂载方式（路由器侧）：
-#   rule-provider `custom-domestic`（behavior: classical，即本文件）
-#   + mihomo nameserver-policy："rule-set:custom-domestic" -> 127.0.0.1:5533
-#
-# 维护规则：
-#   [加入] 走国内直连、且不在 geosite:private,cn 的漏网国内域名
-#          -> 加到下方 payload，格式：- DOMAIN-SUFFIX,example.com
-#             （DOMAIN-SUFFIX 匹配该域名及其全部子域名）
-#   [勿加] 私人 / 个人 / 敏感域名 -> 本仓库是 PUBLIC 的，加进去会
-#          暴露使用习惯与身份；如需让私人域名走 smartdns，请在路由器
-#          本地单独处理（policy 本地键），不要放进本仓库。
-#
-# 手动同步（改完立即生效，不必等 interval 86400 自动拉取）：
-#   1) 拉取最新名单：
-#      curl -sL https://raw.githubusercontent.com/PhoenixTrees/ClashRule/refs/heads/main/custom_domestic.yaml -o /etc/openclash/rule_provider/custom-domestic.yaml
-#   2) 热重载：
-#      curl -X PUT "http://127.0.0.1:9090/configs?force=true" -H "Authorization: Bearer <controller_secret>" -H "Content-Type: application/json" -d '{"path":"/etc/openclash/自用.yaml"}'
-# ============================================================
 
 payload: []
