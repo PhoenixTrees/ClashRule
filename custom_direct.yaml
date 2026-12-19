@@ -78,7 +78,6 @@ payload:
   - DOMAIN-SUFFIX,amazontrust.com
   - DOMAIN-SUFFIX,ssl.com
   - DOMAIN-SUFFIX,adtidy.org
-  - DOMAIN-SUFFIX,nousresearch.github.io
 
 # DOMAIN
   - DOMAIN,clash.razord.top
@@ -98,7 +97,6 @@ payload:
   - DOMAIN,static.adtidy.org
   - DOMAIN,ecs.office.com
   - DOMAIN,twg.kakaocdn.net
-  - DOMAIN,api.ip.sb
   - DOMAIN,nyc.1271428959.workers.dev
   - DOMAIN,hermes-agent.nousresearch.com
   - DOMAIN,hf-mirror.com
