@@ -296,3 +296,12 @@ payload:
   - DOMAIN,hub.rat.dev
   - DOMAIN,docker.1panel.live
   - DOMAIN,dockerproxy.link
+# ── 2026-12-19 日志审计优选直连（Clash DIRECT 出站 3 轮实测全通且显著优于代理）──
+# 微软 Edge 浏览器配置与遥测：直连 344ms vs 代理 848ms (快 60%)
+  - DOMAIN,config.edge.skype.com
+# 微软网络位置与在线状态服务：代理全盘超时，直连 808ms 稳定可用
+  - DOMAIN,inference.location.live.net
+# Globalping 网络诊断 API：代理全盘超时，直连 787ms 稳定可用
+  - DOMAIN,api.globalping.io
+# 移动端常用应用 API：直连 210ms vs 代理 1451ms (提速 85%)
+  - DOMAIN,api.jjlin.sancttech.com
