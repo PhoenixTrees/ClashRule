@@ -290,3 +290,9 @@ payload:
   - DOMAIN,public.games.geforce.com
   - DOMAIN,checkout.airwallex.com
   - DOMAIN,perplexity-gateway.nousresearch.com
+# ── Docker 镜像加速站（实测直连可用；避免海外 CDN / 香港 IP 误入代理）──
+  - DOMAIN,docker.m.daocloud.io
+  - DOMAIN,docker.1ms.run
+  - DOMAIN,hub.rat.dev
+  - DOMAIN,docker.1panel.live
+  - DOMAIN,dockerproxy.link
